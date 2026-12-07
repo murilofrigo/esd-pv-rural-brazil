@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Suitability of Brazilian rural properties for utility-scale photovoltaic plants: Processing scripts, input-source list and output rasters"
+authors:
+  - family-names: Frigo
+    given-names: Murilo Miceno
+    affiliation: "Instituto Federal de Mato Grosso do Sul (IFMS)"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/murilofrigo/esd-pv-rural-brazil"
+keywords:
+  - utility-scale photovoltaic
+  - site suitability
+  - fuzzy Gamma
+  - IRENA
+  - rural properties
+  - Brazil

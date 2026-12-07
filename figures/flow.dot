@@ -1,0 +1,34 @@
+digraph G {
+  rankdir=TB; nodesep=0.35; ranksep=0.35; dpi=300;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#f2f2f2", color="#555555", width=2.4];
+  edge [color="#555555", arrowsize=0.7];
+
+  subgraph cluster_a { label="A – Meteorology"; fontname="Helvetica-Bold"; fontsize=11; color="#c9a227"; style=rounded;
+    ghi [label="Global horizontal irradiation\n(GHI, LABREN/INPE)", fillcolor="#fdf3d0"];
+    tmp [label="Mean annual temperature\n(IPEF)", fillcolor="#fdf3d0"];
+  }
+  subgraph cluster_b { label="B – Infrastructure"; fontname="Helvetica-Bold"; fontsize=11; color="#3b7dbf"; style=rounded;
+    tl [label="Transmission lines\n(EPE)", fillcolor="#dbe9f7"];
+    ss [label="Substations\n(EPE)", fillcolor="#dbe9f7"];
+    rd [label="Roads\n(IBGE BC250)", fillcolor="#dbe9f7"];
+  }
+  car [label="Rural property boundaries\n(CAR)", fillcolor="#dcefd9"];
+  exc [label="Protected land excluded:\nconservation units (ICMBio, except APA),\nindigenous lands (FUNAI),\nquilombola territories (INCRA)", fillcolor="#e6e6e6"];
+  val [label="Consistency check:\n469 utility-scale PV plants (EPE)\nand vacant hotspots", fillcolor="#fde0cc"];
+
+  reclA [label="Rasterization, reclassification\n(scores 0–4) and fuzzification [0, 1]"];
+  reclB [label="Rasterization, Euclidean distance,\nreclassification (scores 0–4)\nand fuzzification [0, 1]"];
+  muA [label="μA: weighted aggregation\n(irradiation 20, temperature 7)", fillcolor="#fdf3d0"];
+  muB [label="μB: weighted aggregation\n(C.1 substation ≤10 km: 10,\nC.2 grid distance: 10, C.3 roads: 5)", fillcolor="#dbe9f7"];
+  gam [label="Fuzzy Gamma (γ = 0.5)\nS = Gamma(μA, μB)", fillcolor="#e8e0f2"];
+  cls [label="Removal of protected land, restriction to\nCAR properties and classification\ninto five suitability classes"];
+  stat [label="Regional statistics\n(five macro-regions and Legal Amazon)"];
+
+  ghi -> reclA; tmp -> reclA;
+  tl -> reclB; ss -> reclB; rd -> reclB;
+  reclA -> muA; reclB -> muB;
+  muA -> gam; muB -> gam;
+  gam -> cls -> stat;
+  car -> cls; exc -> cls;
+  cls -> val;
+}
