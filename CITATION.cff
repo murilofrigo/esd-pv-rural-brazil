@@ -4,9 +4,26 @@ title: "Suitability of Brazilian rural properties for utility-scale photovoltaic
 authors:
   - family-names: Frigo
     given-names: Murilo Miceno
-    affiliation: "Instituto Federal de Mato Grosso do Sul (IFMS)"
-version: 1.0.0
-date-released: 2026-12-03
+    affiliation: "Federal Institute of Education, Science and Technology of Mato Grosso do Sul (IFMS)"
+    orcid: "https://orcid.org/0000-0002-2499-7592"
+  - family-names: Gabriel Filho
+    given-names: Luis Roberto Almeida
+    affiliation: "São Paulo State University (UNESP)"
+    orcid: "https://orcid.org/0000-0002-7269-2806"
+  - family-names: Siqueira
+    given-names: Jair Antônio Cruz
+    affiliation: "Western Paraná State University (Unioeste)"
+    orcid: "https://orcid.org/0000-0002-0744-5286"
+  - family-names: Gimenes
+    given-names: André Luiz Veiga
+    affiliation: "University of São Paulo (USP)"
+    orcid: "https://orcid.org/0000-0001-7903-4139"
+  - family-names: Caneppele
+    given-names: Fernando de Lima
+    affiliation: "University of São Paulo (USP)"
+    orcid: "https://orcid.org/0000-0003-4498-8682"
+version: 1.0.1
+date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/murilofrigo/esd-pv-rural-brazil"
 keywords:
