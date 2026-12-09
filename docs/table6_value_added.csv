@@ -1,0 +1,6 @@
+model,plants_top5,area_top5,plants_top10,area_top10,plants_top25,area_top25
+Meteorology only (muA),15.4,12.1,15.4,12.1,60.1,25.7
+Distance to substation,61.4,5.0,75.3,10.1,91.7,25.1
+Infrastructure group (muB),59.7,8.2,64.4,12.3,91.7,29.0
+Weighted sum of the five criteria,56.3,6.1,65.5,10.7,91.3,26.3
+Full index S (Gamma 0.5),56.3,6.1,65.7,10.2,92.5,25.1
